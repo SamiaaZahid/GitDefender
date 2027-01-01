@@ -1,6 +1,8 @@
-name: GitDefender
-description: Lightweight PR and commit diff scanner using fast regex checks and Gemini free-tier review.
-
+name: 'GitDefender CI'
+description: 'Lightweight PR and commit diff scanner using fast regex checks and Gemini free-tier review.'
+branding:
+  icon: 'shield'
+  color: 'gray-dark'
 inputs:
   gemini_api_key:
     description: Gemini API key from Google AI Studio (falls back to regex-only checks if empty or rate-limited).
