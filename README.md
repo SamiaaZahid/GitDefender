@@ -1,5 +1,7 @@
 # GitDefender
 
+![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square) ![Language: Python](https://img.shields.io/badge/Language-Python-3776ab?style=flat-square) ![AI: Gemini API](https://img.shields.io/badge/AI-Gemini%20API-4285f4?style=flat-square)
+
 Lightweight composite GitHub Action that scans pull request and commit diffs with regex secret/risk checks and an optional Gemini review.
 
 ## Why this exists
